@@ -1,0 +1,6 @@
+Bureau name artwork
+The title mark "絲絡清潔局" is rasterized from Droid Sans Fallback.
+Copyright 2006-2010 Google Corp.
+Licensed under the Apache License, Version 2.0.
+http://www.apache.org/licenses/LICENSE-2.0
+The font file itself is not redistributed.
